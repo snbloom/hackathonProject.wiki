@@ -3,7 +3,6 @@
 [App Name] is an app to help friends keep in touch and connect on a deeper level.
 ​
 ## Audience
-[Who cares/uses it? Why?]
 
 For people who are super busy and want to connect with their friends through the art form of letter writing. All ages welcome. Mostly though, we predict it will be used by millenials. 
 ​
@@ -12,23 +11,20 @@ A user opens the app to connect with a friend, and types up a letter which will 
 ​
 # Technical
 ## Models
-[What data are we dealing with? What classes will we create for that data?]
 Core Data (To save drafts)
-Firebase (To login in)
+Firebase (To login in and save user info)
 Direct Mailer API
 
 ## Views
-[What custom views do we need to create? Include pictures of your prototypes/sketches!]
 ​
 ## Controllers
-[What controllers will we need? What will they
- Do?]
-
-Login view controller
+LoginViewController
+CreateAnAccountViewController
 ​
 
 ## Other
-[Any other frameworks / things we will need? Helpers? Services?]
+Core Data
+UserService
 ​
 # Daily Milestone
 
